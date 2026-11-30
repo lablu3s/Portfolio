@@ -58,10 +58,10 @@ O **Stok Prontu** resolve estes problemas ao oferecer uma aplicação móvel e d
 | --- | --- | --- |
 | **Base de Dados (Backend/Data Layer)** | **Google Sheets** | Alojamento relacional dos dados (`Utilizador`, `Produto`, `Categorias`, `Estante`, `Itens_Venda`, `Vendas` e `Contabilidade_Diaria`). |
 | **Plataforma de Desenvolvimento (Frontend/App)** | **Google AppSheet** | Motor no-code responsável pela interface, regras de negócio e motor offline. |
-| **Motor de Documentos** | **Google Docs** | Elaboração de documentação técnica. |
+| **Motor de Documentos** | **Google Docs / Manus** | Elaboração de documentação técnica. |
 | **Armazenamento de Ficheiros** | **Google Drive** | Alojamento dos dados, imagens e templates utilizados no AppSheet. |
 | **Design & Identidade** | **Canva / Gemini** | Criação de logótipo personalizado, paleta de cores (#66331E) e prototipagem visual. |
-| **Produção Audiovisual** | **Canva / Capcut** | Criação de video demonstrativo do funcionamento da aplicação. |
+| **Produção Audiovisual** | **Canva / CapCut** | Criação de video demonstrativo do funcionamento da aplicação. |
 
 ---
 
@@ -215,30 +215,27 @@ O projeto foi concebido e executado por uma equipa dedicada de 2 elementos:
 ## 📁 Estrutura do Repositório
 
 ```text
+M9_Demo_Day/
 ├── docs/
 |   ├── relatorio_final.pdf # Relatório dos resultados esperados e metodologia
 |   ├── apresentação.pdf # Documentação visual do pitch
 │   ├── Stok_Prontu_Especificacao_Tecnica.pdf
 │   │                             # Especificação técnica, fórmulas e colunas virtuais
-│   ├── Stok_Prontu_Engenharia_de_Requisitos.pdf
-│   │                             # Levantamento e definição das funcionalidades
-│   ├── Stok_Prontu_Desenho_do_Sistema.pdf
-│   │                             # Arquitetura, fluxos e documentação visual do sistema
 │   └── Stok_Prontu_Fontes_Diagramas/
-│       ├── README.txt            # Explicação das fontes dos diagramas
+│       ├── README.txt            # Orientações sobre os ficheiros-fonte dos diagramas
 │       ├── arquitetura.mmd       # Arquitetura e integrações do sistema
 │       ├── casos_de_uso.mmd      # Atores e casos de uso
-│       ├── modelo_dados.mmd      # Entidades e relações do modelo de dados
+│       ├── interacoes_offline.mmd # Fluxo offline e sincronização dos dados
 │       ├── interacoes_venda.mmd  # Fluxo da venda e emissão do recibo
-│       └── interacoes_offline.mmd # Fluxo offline e sincronização dos dados
-├── templates/
-│   └── Template_recibo.pdf         # Modelo de recibo utilizado pela aplicação
+│       └── modelo_dados.mmd      # Entidades e relações do modelo de dados
 ├── media/
-│   ├── Launch_image.jfif           # Imagem de abertura da aplicação
-│   ├── Logo.png                    # Recurso gráfico oficial da marca
-│   └── Produto_Images/             # Imagens dos produtos do inventário
-│       └── ART-001..ART-050.      # Imagens associadas aos artigos cadastrados
-└── README.md                       # Documentação principal do repositório
+│   ├── Launch_image.jfif         # Imagem de abertura da aplicação
+│   ├── Logo.png                  # Identidade visual e logótipo da marca
+│   ├── demonstração_app.mp4      # Vídeo demonstrativo da aplicação
+│   └── Imagens de Produtos/      # 50 imagens dos produtos do inventário
+├── templates/
+│   └── Template_recibo.pdf       # Modelo de recibo utilizado pela aplicação
+└── README.md                     # Documentação principal do projeto
 ```
 
 ---
