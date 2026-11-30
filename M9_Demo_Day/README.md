@@ -2,7 +2,7 @@
 
 ### Seja bem-vindo ao repositório de Demo Day. Este é o módulo final que faz parte do percurso educativo no âmbito do Programa SKODJI DIGITAL. 
 
-## 👥 Equipa Aida e Lorette
+## 👥 Equipa Stok Prontu
 
 * **Lorette Araújo** (Coordenadora)— *Desenvolvimento banco de dados, Configuração AppSheet e Gestão de Projeto*
 * **Aida Rodrigues** (Membro) — *Documentação técnica e Identidade de Projeto*
@@ -196,7 +196,7 @@ O projeto foi concebido e executado por uma equipa dedicada de 2 elementos:
 - [x] Organização dos documentos e dados no Google Drive.
 - [x] Sincronização offline e acesso multiplataforma através do AppSheet.
 - [x] Visualização da contabilidade diária.
-- [x] Documentação técnica, manual do utilizador, identidade visual e vídeo demonstrativo.
+- [x] Documentação técnica, identidade visual e vídeo demonstrativo.
 
 ### 🔄 Por implementar ou concluir
 
