@@ -1,16 +1,16 @@
 ## 📦 Módulo 9 — Demo Day
 
-### Seja bem-vindo ao repositório de Demo Day. Este é o módulo final que faz parte do percurso educativo no âmbito do Programa SKODJI DIGITAL. 
+### Seja bem-vindo ao repositório do Demo Day. Este é o módulo final do percurso educativo no âmbito do Programa SKODJI DIGITAL.
 
 ## 👥 Equipa Stok Prontu
 
-* **Lorette Araújo** (Coordenadora)— *Desenvolvimento banco de dados, Configuração AppSheet e Gestão de Projeto*
-* **Aida Rodrigues** (Membro) — *Documentação técnica e Identidade de Projeto*
+* **Lorette Araújo** (Coordenadora) — *Desenvolvimento da base de dados, configuração do AppSheet e gestão de projeto*
+* **Aida Rodrigues** (Membro) — *Documentação técnica e identidade visual do projeto*
 
 
-Este repositório documenta a elaboração do Projeto Final para a Demonstração e Avaliação no **DemoDay**. Contém a documentação técnica, relatório de dados, apresentação (pitch) e um video demonstrativo.
+Este repositório documenta a elaboração do Projeto Final para demonstração e avaliação no **Demo Day**. Contém a documentação técnica, o relatório de dados, a apresentação (pitch) e um vídeo demonstrativo.
 
-# 📦🛒Stok Prontu 
+# 📦🛒 Stok Prontu
 > App de Gestão diária de inventário e vendas para o comércio local
 
 O **Stok Prontu** é uma solução desenvolvida para simplificar a gestão operacional de pequenos e médios estabelecimentos comerciais. A aplicação centraliza o controlo de stock em tempo real com **sincronização offline suportada pelo AppSheet**, o registo ágil de vendas no balcão, o cálculo automático de valores e a emissão instantânea de recibos em PDF.
@@ -39,9 +39,9 @@ O **Stok Prontu** resolve estes problemas ao oferecer uma aplicação móvel e d
 
 ## ✨ Principais Funcionalidades
 
-* **📡 Sincronização Offline Automática:** Funcionamento contínuo sem rede e sincronização em segundo plano assim que detetado sinal.
-* **📦 Gestão de Dinâmica de Stock:** Base de dados pronta e otimizada para navegação fluida por dezenas de itens. Colunas virtuais que calculam o stock atualizado automaticamente com base nas entradas e saídas de mercadoria.
-* **⚡ Ações Rápidas:** Botões diretos nas diferentes vistas para atualizar quantidades de produtos na estante, adicionar ou excluir produtos, finalizar vendas e fazer o fecho da contabilidade diária sem abrir formulários extensos.
+* **📡 Sincronização Offline Automática:** Funcionamento contínuo sem rede e sincronização em segundo plano assim que o dispositivo volta a ter ligação.
+* **📦 Gestão Dinâmica de Stock:** Base de dados otimizada para navegação fluida por dezenas de itens. Colunas virtuais calculam o stock atualizado automaticamente com base nas entradas e saídas de mercadoria.
+* **⚡ Ações Rápidas:** Botões diretos nas diferentes vistas para atualizar quantidades de produtos na estante, adicionar ou eliminar produtos, finalizar vendas e efectuar o fecho da contabilidade diária sem abrir formulários extensos.
 * **🚨 Alertas Visuais de Stock Crítico:** *Format Rules* personalizadas que destacam automaticamente a amarelo os produtos com quantidade abaixo do limite mínimo.
 * **🚨 Automação de Stock Crítico:** Disparo de *Bot* de automação quando os produtos atingem uma quantidade abaixo do limite mínimo, enviando uma notificação por email.
 * **📋 Seleção Dinâmica de Categorias:** Padronização de categorias via listas *drop-down*.
@@ -49,7 +49,8 @@ O **Stok Prontu** resolve estes problemas ao oferecer uma aplicação móvel e d
 * **💳 Registo Rápido de Vendas:** Seleção de produtos com cálculo automático de subtotal por item.
 * **💵 Gestão de Pagamentos:** Registo do valor entregue pelo cliente com cálculo automático de troco e validações para evitar valores negativos.
 * **📄 Automação de Recibos em PDF:** Disparo de *Bot* de automação ao finalizar cada venda, gerando um documento estilizado com a marca **Stok Prontu**.
-* **📱 Multiplataforma (Android, iOS e Web):** Aplicação instalável via AppSheet em smartphones, tablets e browsers.
+* **📱 Multiplataforma (Android, iOS e Web):** Aplicação instalável via AppSheet em smartphones, tablets e navegadores.
+
 ---
 
 ## 🛠️ Stack Tecnológica & Ferramentas
@@ -58,10 +59,10 @@ O **Stok Prontu** resolve estes problemas ao oferecer uma aplicação móvel e d
 | --- | --- | --- |
 | **Base de Dados (Backend/Data Layer)** | **Google Sheets** | Alojamento relacional dos dados (`Utilizador`, `Produto`, `Categorias`, `Estante`, `Itens_Venda`, `Vendas` e `Contabilidade_Diaria`). |
 | **Plataforma de Desenvolvimento (Frontend/App)** | **Google AppSheet** | Motor no-code responsável pela interface, regras de negócio e motor offline. |
-| **Motor de Documentos** | **Google Docs / Manus** | Elaboração de documentação técnica. |
+| **Elaboração de Documentação** | **Google Docs / ferramentas de IA** | Criação e organização da documentação técnica. |
 | **Armazenamento de Ficheiros** | **Google Drive** | Alojamento dos dados, imagens e templates utilizados no AppSheet. |
 | **Design & Identidade** | **Canva / Gemini** | Criação de logótipo personalizado, paleta de cores (#66331E) e prototipagem visual. |
-| **Produção Audiovisual** | **Canva / CapCut** | Criação de video demonstrativo do funcionamento da aplicação. |
+| **Produção Audiovisual** | **Canva / CapCut** | Criação do vídeo demonstrativo do funcionamento da aplicação. |
 
 ---
 
@@ -217,10 +218,26 @@ O projeto foi concebido e executado por uma equipa dedicada de 2 elementos:
 ```text
 M9_Demo_Day/
 ├── docs/
-|   ├── relatorio_final.pdf # Relatório dos resultados esperados e metodologia
-|   ├── apresentação.pdf # Documentação visual do pitch
+│   ├── Stok_Prontu_Apresentacao_Demo_Day.pdf
+│   │                                 # Apresentação executiva do projeto no Demo Day
+│   ├── Stok_Prontu_Business_Model_Canvas.pdf
+│   │                                 # Modelo de negócio, parceiros, recursos e fontes de receita
+│   ├── Stok_Prontu_Casos_de_Uso.pdf
+│   │                                 # Casos de uso, atores e funcionalidades da solução
+│   ├── Stok_Prontu_Desenho_do_Sistema.pdf
+│   │                                 # Descrição visual dos componentes e funcionamento do sistema
+│   ├── Stok_Prontu_Desenho_e_Arquitetura_do_Sistema.pdf
+│   │                                 # Arquitetura técnica, integrações e organização da solução
+│   ├── Stok_Prontu_Engenharia_de_Requisitos.pdf
+│   │                                 # Levantamento e especificação dos requisitos do projeto
 │   ├── Stok_Prontu_Especificacao_Tecnica.pdf
-│   │                             # Especificação técnica, fórmulas e colunas virtuais
+│   │                                 # Especificação técnica, fórmulas e estrutura dos dados
+│   ├── Stok_Prontu_Modelo_Financeiro_CVE.xlsx
+│   │                                 # Previsões financeiras e análise económica em escudos cabo-verdianos
+│   ├── Stok_Prontu_Proposta_de_Negocio.pdf
+│   │                                 # Proposta de valor, mercado e plano de implementação do negócio
+│   ├── Stok_Prontu_Value_Proposition_Canvas.pdf
+│   │                                 # Benefícios da solução e correspondência às necessidades dos utilizadores
 │   └── Stok_Prontu_Fontes_Diagramas/
 │       ├── README.txt            # Orientações sobre os ficheiros-fonte dos diagramas
 │       ├── arquitetura.mmd       # Arquitetura e integrações do sistema
@@ -232,7 +249,7 @@ M9_Demo_Day/
 │   ├── Launch_image.jfif         # Imagem de abertura da aplicação
 │   ├── Logo.png                  # Identidade visual e logótipo da marca
 │   ├── demonstração_app.mp4      # Vídeo demonstrativo da aplicação
-│   └── Imagens de Produtos/      # 50 imagens dos produtos do inventário
+│   └── Imagens de Produtos/      # Imagens dos produtos do inventário
 ├── templates/
 │   └── Template_recibo.pdf       # Modelo de recibo utilizado pela aplicação
 └── README.md                     # Documentação principal do projeto
@@ -252,12 +269,12 @@ M9_Demo_Day/
 2. Aguarde a importação automática das tabelas.
 
 ### 3. Configurar e personalizar a App
-1. Configuração dos dados das tabelas e as suas propriedades.
-2. Organização das vistas e dos menus, e como os dados serão apresentados.
-3. Formatação de elementos visuais, como o logótipo, as cores, os tamanhos e a tipografia.
-4. Configuração dos botões de ação para determinadas operações.
-5. Automação de Bots, para realizar atividades na App.
-6. Configuração da segurança no sign-in.
+1. Configure os dados das tabelas e as respetivas propriedades.
+2. Organize as vistas e os menus e defina a forma como os dados serão apresentados.
+3. Formate os elementos visuais, incluindo o logótipo, as cores, os tamanhos e a tipografia.
+4. Configure os botões de ação para as operações pretendidas.
+5. Configure os Bots de automação para executar as atividades da aplicação.
+6. Configure a segurança e o início de sessão.
 
 ### 4. Ativar a Sincronização Offline
 1. No painel do AppSheet, vá a **Security / App Properties > Offline Sync**.
@@ -275,5 +292,5 @@ M9_Demo_Day/
 5. Desative o Modo de Avião e confirme a atualização automática dos dados na folha do Google Sheets.
 
 ---
-### 📝 Licença & Uso
-Este projeto foi desenvolvido para fins demonstrativos e académicos de gestão comercial. Sentir-se livre para adaptar e reutilizar a estrutura para o seu próprio negócio.
+### 📝 Uso e Reutilização
+Este projeto foi desenvolvido para fins demonstrativos e académicos de gestão comercial. Sinta-se à vontade para adaptar e reutilizar a estrutura no seu próprio negócio.
