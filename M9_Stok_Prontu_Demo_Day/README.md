@@ -300,3 +300,17 @@ Durante o desenvolvimento deste projeto, foram utilizadas ferramentas de intelig
 
 ### 📝 Uso e Reutilização
 Este projeto foi desenvolvido para fins demonstrativos e académicos de gestão comercial. Sinta-se à vontade para adaptar e reutilizar a estrutura no seu próprio negócio.
+
+---
+### 📝 Licença e direitos de propriedade intelectual
+© 2026 Aida Rodrigues e Lorette Araújo — STOK PRONTU.
+
+Os materiais técnicos originais do projeto são disponibilizados sob a licença MIT, nos termos e dentro do âmbito definidos no ficheiro LICENSE.
+
+As imagens de produtos e as marcas comerciais apresentadas na aplicação são utilizadas para fins ilustrativos e de demonstração do protótipo, no contexto do programa Skodji Digital Reskilling.
+
+Os direitos sobre essas imagens e marcas pertencem aos respetivos titulares. A sua utilização não implica qualquer parceria, patrocínio ou associação comercial com a STOK PRONTU.
+
+O logótipo, a identidade visual e a marca STOK PRONTU, assim como os conteúdos de terceiros e as tecnologias proprietárias utilizadas no desenvolvimento da aplicação, não estão abrangidos pela licença MIT do projeto.
+
+Uma futura exploração comercial da aplicação deverá considerar os direitos e as autorizações aplicáveis à utilização destes recursos.

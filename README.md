@@ -14,7 +14,7 @@ Ao longo desta jornada foram abordados diversos tópicos essenciais orientados p
 | **M06** | 💡Empreendedorismo & Packs de Serviços |
 | **M07** | 📈Growth & Analytics |
 | **M08** | 💻🤖Front-end & IA |
-| **M09** | 🎯Projeto / Demo Day |
+| [**M09**](./M9_Stok_Prontu_Demo_Day/) | 🎯Projeto / Demo Day — **Stok Prontu**, gestão de inventário e vendas para comércio local |
 
 Esta formação teve um período de duração de seis meses, de Maio até Novembro de 2026.
 
