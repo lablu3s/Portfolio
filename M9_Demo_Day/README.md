@@ -292,5 +292,11 @@ M9_Demo_Day/
 5. Desative o Modo de Avião e confirme a atualização automática dos dados na folha do Google Sheets.
 
 ---
+
+### 🤖 Declaração de Uso de Inteligência Artificial
+Durante o desenvolvimento deste projeto, foram utilizadas ferramentas de inteligência artificial como apoio à elaboração e revisão da documentação, à organização de ideias, à estruturação técnica e à criação de elementos visuais. Especificamente, a equipa utilizou o **Canva** no design e na identidade visual, o **Gemini** na pesquisa e geração de conteúdo, o **Manus** na organização e produção documental e o **Claude** na revisão e estruturação técnica. Todas as decisões técnicas, funcionalidades da aplicação e informações apresentadas foram orientadas e validadas pela equipa do projeto. Os documentos e ficheiros produzidos com apoio de IA foram sujeitos a revisão humana antes da sua utilização.
+
+---
+
 ### 📝 Uso e Reutilização
 Este projeto foi desenvolvido para fins demonstrativos e académicos de gestão comercial. Sinta-se à vontade para adaptar e reutilizar a estrutura no seu próprio negócio.
