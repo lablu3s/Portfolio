@@ -216,12 +216,16 @@ O projeto foi concebido e executado por uma equipa dedicada de 2 elementos:
 ## 📁 Estrutura do Repositório
 
 ```text
-M9_Demo_Day/
+M9_Stok_Prontu_Demo_Day/
 ├── docs/
 │   ├── Stok_Prontu_Apresentacao_Demo_Day.pdf
 │   │                                 # Apresentação executiva do projeto no Demo Day
 │   ├── Stok_Prontu_Business_Model_Canvas.pdf
 │   │                                 # Modelo de negócio, parceiros, recursos e fontes de receita
+│   ├── Stok_Prontu_Base_de_Dados_Produtos.pdf
+│   │                                 # Registo documentado dos produtos utilizados no protótipo
+│   ├── Stok_Prontu_Base_de_Dados_Produtos.xlsx
+│   │                                 # Catálogo editável com os produtos e dados iniciais
 │   ├── Stok_Prontu_Casos_de_Uso.pdf
 │   │                                 # Casos de uso, atores e funcionalidades da solução
 │   ├── Stok_Prontu_Desenho_do_Sistema.pdf
@@ -251,7 +255,10 @@ M9_Demo_Day/
 │   ├── demonstração_app.mp4      # Vídeo demonstrativo da aplicação
 │   └── Imagens de Produtos/      # Imagens dos produtos do inventário
 ├── templates/
+│   ├── Recibo_VND-001_2026-11-25_Exemplo.pdf
+│   │                             # Exemplo de recibo emitido pela aplicação
 │   └── Template_recibo.pdf       # Modelo de recibo utilizado pela aplicação
+├── LICENSE                       # Termos da licença MIT do projeto
 └── README.md                     # Documentação principal do projeto
 ```
 
