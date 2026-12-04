@@ -216,50 +216,48 @@ O projeto foi concebido e executado por uma equipa dedicada de 2 elementos:
 ## 📁 Estrutura do Repositório
 
 ```text
-M9_Stok_Prontu_Demo_Day/
-├── docs/
-│   ├── Stok_Prontu_Apresentacao_Demo_Day.pdf
-│   │                                 # Apresentação executiva do projeto no Demo Day
-│   ├── Stok_Prontu_Business_Model_Canvas.pdf
-│   │                                 # Modelo de negócio, parceiros, recursos e fontes de receita
-│   ├── Stok_Prontu_Base_de_Dados_Produtos.pdf
-│   │                                 # Registo documentado dos produtos utilizados no protótipo
-│   ├── Stok_Prontu_Base_de_Dados_Produtos.xlsx
-│   │                                 # Catálogo editável com os produtos e dados iniciais
-│   ├── Stok_Prontu_Casos_de_Uso.pdf
-│   │                                 # Casos de uso, atores e funcionalidades da solução
-│   ├── Stok_Prontu_Desenho_do_Sistema.pdf
-│   │                                 # Descrição visual dos componentes e funcionamento do sistema
-│   ├── Stok_Prontu_Desenho_e_Arquitetura_do_Sistema.pdf
-│   │                                 # Arquitetura técnica, integrações e organização da solução
-│   ├── Stok_Prontu_Engenharia_de_Requisitos.pdf
-│   │                                 # Levantamento e especificação dos requisitos do projeto
-│   ├── Stok_Prontu_Especificacao_Tecnica.pdf
-│   │                                 # Especificação técnica, fórmulas e estrutura dos dados
-│   ├── Stok_Prontu_Modelo_Financeiro_CVE.xlsx
-│   │                                 # Previsões financeiras e análise económica em escudos cabo-verdianos
-│   ├── Stok_Prontu_Proposta_de_Negocio.pdf
-│   │                                 # Proposta de valor, mercado e plano de implementação do negócio
-│   ├── Stok_Prontu_Value_Proposition_Canvas.pdf
-│   │                                 # Benefícios da solução e correspondência às necessidades dos utilizadores
-│   └── Stok_Prontu_Fontes_Diagramas/
-│       ├── README.txt            # Orientações sobre os ficheiros-fonte dos diagramas
-│       ├── arquitetura.mmd       # Arquitetura e integrações do sistema
-│       ├── casos_de_uso.mmd      # Atores e casos de uso
-│       ├── interacoes_offline.mmd # Fluxo offline e sincronização dos dados
-│       ├── interacoes_venda.mmd  # Fluxo da venda e emissão do recibo
-│       └── modelo_dados.mmd      # Entidades e relações do modelo de dados
-├── media/
-│   ├── Launch_image.jfif         # Imagem de abertura da aplicação
-│   ├── Logo.png                  # Identidade visual e logótipo da marca
-│   ├── demonstração_app.mp4      # Vídeo demonstrativo da aplicação
-│   ├── Stok Prontu_mobile.mp4    # Demonstração da aplicação em dispositivo móvel
-│   ├── Stok Prontu_web.mp4       # Demonstração da aplicação no navegador
-│   └── Imagens de Produtos/      # Imagens dos produtos do inventário
-├── templates/
-│   ├── Recibo_VND-001_2026-11-25_Exemplo.pdf
-│   │                             # Exemplo de recibo emitido pela aplicação
-│   └── Template_recibo.pdf       # Modelo de recibo utilizado pela aplicação
+M9_Stok_Prontu_Demo_Day/           # Projeto de gestão de stock STOK PRONTU
+├── docs/                          # Documentação e materiais do projeto
+│   ├── 01_MVP/                    # Definição, validação e planeamento do MVP
+│   │   ├── Definicao_e_Validacao_do_MVP.pdf # Âmbito e validação do produto mínimo viável
+│   │   └── Roadmap_do_Produto.pdf # Etapas previstas para evolução do produto
+│   ├── 02_Documentacao_Tecnica/   # Especificações e modelos técnicos
+│   │   ├── Diagramas_UML/         # Diagramas UML e script de geração
+│   │   ├── Casos_de_Uso.pdf       # Atores e casos de uso da aplicação
+│   │   ├── Desenho_e_Arquitetura_do_Sistema.pdf # Componentes e arquitetura da solução
+│   │   ├── Dicionario_de_Dados.xlsx # Campos, tipos e descrições dos dados
+│   │   ├── Engenharia_de_Requisitos_EARS.pdf # Requisitos descritos no formato EARS
+│   │   ├── Matriz_de_Permissoes.xlsx # Permissões por perfil de utilizador
+│   │   ├── Matriz_de_Rastreabilidade.xlsx # Relação entre requisitos e validações
+│   │   ├── Stok_Prontu_Base_de_Dados_Produtos.pdf # Documentação do catálogo de produtos
+│   │   ├── Stok_Prontu_Base_de_Dados_Produtos.xlsx # Dados editáveis dos produtos
+│   │   └── Stok_Prontu_Especificacao_Tecnica.pdf # Fórmulas, tabelas e regras técnicas
+│   ├── 03_Testes_e_Utilizacao/    # Materiais de testes e apoio aos utilizadores
+│   │   ├── Evidencias/            # Capturas de ecrã e exemplo de recibo
+│   │   ├── Guia_Rapido_Caixa.pdf  # Instruções rápidas para operações de caixa
+│   │   ├── Manual_do_Utilizador.pdf # Instruções de utilização da aplicação
+│   │   ├── Plano_de_Testes.xlsx   # Casos e resultados esperados dos testes
+│   │   └── Relatorio_de_Validacao.pdf # Resultados da validação da solução
+│   ├── 04_Modelo de Negocio/      # Planeamento comercial e financeiro
+│   │   ├── Business_Model_Canvas.pdf # Modelo de negócio numa página
+│   │   ├── Modelo_Financeiro_CVE.xlsx # Previsões financeiras em escudos cabo-verdianos
+│   │   ├── Proposta_de_Negocio.pdf # Proposta de valor e implementação do negócio
+│   │   ├── Questionario_Validacao_Mercado.pdf # Questionário de validação do mercado
+│   │   └── Value_Proposition_Canvas.pdf # Necessidades dos clientes e valor da solução
+│   └── 05_Comunicacao_e_Demo_Day/ # Materiais de comunicação e apresentação
+│       ├── Apresentacao_STOK_PRONTU_Demo_Day.pdf # Apresentação do projeto no Demo Day
+│       ├── Identidade_Visual.pdf  # Elementos da identidade visual da marca
+│       └── Pitch_5_Minutos.pdf    # Guião para apresentação de cinco minutos
+├── media/                         # Imagens e vídeos da aplicação
+│   ├── Imagens de Produtos/       # Imagens dos produtos do catálogo
+│   ├── demonstração_app.mp4       # Demonstração geral da aplicação
+│   ├── Launch_image.jfif          # Imagem de abertura da aplicação
+│   ├── Logo.png                   # Logótipo da STOK PRONTU
+│   ├── Stok Prontu_mobile.mp4     # Demonstração da aplicação em dispositivo móvel
+│   └── Stok Prontu_web.mp4        # Demonstração da aplicação no navegador
+├── templates/                     # Modelos e exemplos de documentos gerados
+│   ├── Recibo_VND-001_2026-11-25_Exemplo.pdf # Exemplo de recibo emitido
+│   └── Template_recibo.pdf        # Modelo de recibo usado pela aplicação
 ├── LICENSE                       # Termos da licença MIT do projeto
 └── README.md                     # Documentação principal do projeto
 ```
@@ -267,6 +265,13 @@ M9_Stok_Prontu_Demo_Day/
 ---
 
 ## ⚙️ Como Configurar e Implementar o Projeto
+
+### 🔗 Acesso à Aplicação (Restrito)
+
+> [Install on mobile](https://www.appsheet.com/newshortcut/c4ee3679-5821-4135-8ffb-03ef317132a5)
+
+> [Open in browser](https://www.appsheet.com/start/c4ee3679-5821-4135-8ffb-03ef317132a5)
+
 
 ### 1. Preparar o Google Sheets
 1. Crie uma nova folha de cálculo no Google Drive com as abas `Utilizador`, `Produto`, `Estante`, `Categorias`, `Itens_Venda`, `Vendas` e `Contabilidade_Diaria`.
