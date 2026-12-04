@@ -253,6 +253,8 @@ M9_Stok_Prontu_Demo_Day/
 │   ├── Launch_image.jfif         # Imagem de abertura da aplicação
 │   ├── Logo.png                  # Identidade visual e logótipo da marca
 │   ├── demonstração_app.mp4      # Vídeo demonstrativo da aplicação
+│   ├── Stok Prontu_mobile.mp4    # Demonstração da aplicação em dispositivo móvel
+│   ├── Stok Prontu_web.mp4       # Demonstração da aplicação no navegador
 │   └── Imagens de Produtos/      # Imagens dos produtos do inventário
 ├── templates/
 │   ├── Recibo_VND-001_2026-11-25_Exemplo.pdf
